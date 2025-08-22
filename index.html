@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VALORANT</title>
+  <link rel="stylesheet" href="styile.css">
+  <!-- bootstrap-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+
+
+  <!-- font family 1 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <!-- font family 2 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Rubik+Mono+One&family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <!-- font family 3 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bangers&family=Rubik+Mono+One&family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+  <!-- font family 4 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bangers&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rubik+Mono+One&family=Saira:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-black h-20  fixed-top">
+    <div class="container-fluid">
+      <div>
+        <img class="img-fluid" style="max-height:50px;" src="./images/logo-removebg-preview.png" alt="">
+      </div>
+
+      <div>
+        <img class="img-fluid" style="max-height:80px;" src="./images/valo-logo-removebg-preview.png" alt="">
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown ">
+            <a class="nav-link dropdown-toggle nav-link active" href="#" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              GAME INFO
+            </a>
+
+            <ul class="dropdown-menu bg-danger">
+              <li><a class="dropdown-item text-black " href="#">AGENTS</a></li>
+              <li><a class="dropdown-item text-black" href="#">MAPS</a></li>
+              <li><a class="dropdown-item text-black" href="#">ARSENAL</a></li>
+              <li><a class="dropdown-item text-black" href="#">PREMIER</a></li>
+            </ul>
+          </li>
+          >
+          <li class="nav-item">
+            <a class="nav-link active  " aria-current="page" href="#">MEDIA</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link nav-link active" href="#">NEWS</a>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link active " aria-current="page" href="#">SUPPORT</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active " aria-current="page" href="#">OUR SOCIALS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active " aria-current="page" href="#">ESPORTS</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active " aria-current="page" href="#">CHAMPIONS OF CHAMPIONS</a>
+          </li>
+        </ul>
+        <form class="d-flex align-items-center gap-2" role="search">
+  <!-- Search Button -->
+  <button type="button" class="icon-btn">
+    <i class="fas fa-search"></i>
+  </button>
+
+  <!-- Language Button -->
+  <button type="button" class="icon-btn">
+    <i class="fas fa-globe"></i>
+  </button>
+
+  <!-- Play Now Button -->
+  <button class="play-btn" type="button">PLAY NOW</button>
+</form>
+
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Background Video -->
+  <video autoplay muted loop class="bg-video">
+    <source src="./valo-vedio.mp4" type="video/mp4">
+    Your browser does not support video.
+  </video>
+
+  <!-- Overlay content -->
+  <div class="hero d-flex flex-column justify-content-center align-items-center text-center">
+    <h1 id="valo" class="fw-bold ">VALORANT</h1>
+    <p id="para" class="fw-bold">VALORANT — A 5V5 TACTICAL SHOOTER FEATURING AGENTS WITH UNIQUE ABILITIES</p>
+    <a id="buttonn" href="#" class="btn btn-danger ">PLAY FOR FREE</a>
+  </div>
+
+  <!-- card section -->
+  <div class="container py-1">
+    <!-- Section Title -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+      <h2 class="fw-bold text-dark">THE LATEST</h2>
+      <a href="#" class="text-dark fw-bold text-decoration-none">
+        GO TO NEWS PAGE <i class="bi bi-box-arrow-up-right"></i>
+      </a>
+    </div>
+
+    <!-- News Grid -->
+    <div class="row g-4 ">
+      <!-- Card 1 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="./images/v25.avif" class="card-img-top" alt="Patch Notes">
+          <div class="card-body">
+            <span class="text-danger fw-bold">GAME UPDATES</span>
+            <span class="text-muted ms-2">| 8/19/2025</span>
+            <h5 class="card-title fw-bold mt-2">VALORANT Patch Notes 11.04</h5>
+            <p class="card-text text-muted">Sage mains rejoice, new map rotation, and some more.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="./images/Tenzz.jpg" class="card-img-top" alt="Esports">
+          <div class="card-body">
+            <small class="text-danger fw-bold">ESPORTS</small>
+            <small class="text-muted ms-2">| 8/18/2025</small>
+            <h5 class="card-title fw-bold mt-2">VALORANT Pros Build VCT Fantasy 5-Stacks</h5>
+            <p class="card-text text-muted">Building a roster is hard, but these VALORANT pros were up to the challenge.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-4">
+        <div class="card border-0 shadow-sm h-100">
+          <img src="./images/paris.avif" class="card-img-top" alt="Champions Paris">
+          <div class="card-body">
+            <small class="text-danger fw-bold">ESPORTS</small>
+            <small class="text-muted ms-2">| 8/13/2025</small>
+            <h5 class="card-title fw-bold mt-2">Champions Paris Tickets On Sale Now</h5>
+            <p class="card-text text-muted">Get Your Tickets for Champions Paris!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Season 2025 section -->
+  <section class="v25 d-flex align-items-center">
+    <div class="container text-white">
+      <h1 class="fw-bold display-3">SEASON 2025<br>// ACT IV</h1>
+      <p class="lead">Brave the harsh beauty of Corrode. New ground, classic energy.</p>
+      <a href="#" class="btn btn-danger btn-lg">WATCH NOW</a>
+    </div>
+  </section>
+  <!-- we are valorant -->
+  <div class="container py-5">
+    <div class="row align-items-center">
+      <!-- Left Section -->
+      <div class="col-md-6">
+        <h1 id="vtitle" class="valorant-title">WE ARE VALORANT</h1>
+        <h5 class="fw-bold mt-4">DEFY THE LIMITS</h5>
+        <p class="valorant-text">
+          Blend your style and experience on a global, competitive stage.
+          You have 13 rounds to attack and defend your side using sharp gunplay and tactical abilities.
+          And, with one life per-round, you'll need to think faster than your opponent if you want to survive.
+          Take on foes across Competitive and Unranked modes as well as Deathmatch and Spike Rush.
+        </p>
+        <a href="#" class="btn btn-learn">LEARN THE GAME</a>
+      </div>
+      <!-- Right Section -->
+      <div class="col-md-6 text-center">
+        <video class="valorant-video" autoplay muted loop playsinline>
+          <source src="./Hypnotic [Valorant Edit].mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </div>
+  </div>
+  <!-- AGENTS -->
+  <section class="agents-section">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Left: Agents Image -->
+        <div class="col-lg-6 text-center agents-image">
+          <img src="images/agent.avif" alt="Valorant Agents">
+        </div>
+        <!-- Right: Text Content -->
+        <div class="col-lg-6 agents-text">
+          <h1>YOUR AGENTS</h1>
+          <p><strong>CREATIVITY IS YOUR GREATEST WEAPON.</strong></p>
+          <p>
+            More than guns and bullets, you’ll choose an Agent armed with adaptive,
+            swift, and lethal abilities that create opportunities to let your gunplay shine.
+            No two Agents play alike, just as no two highlight reels will look the same.
+          </p>
+          <button class="btn btn-dark">VIEW ALL AGENTS</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+    <!-- MAPS Section -->
+  <section class="maps-section">
+    <div class="container">
+      <div class="row align-items-center">
+        
+        <!-- Left: Text -->
+        <div class="col-lg-6 maps-text">
+          <h1>YOUR MAPS</h1>
+          <p class="subtitle fw-bold">FIGHT AROUND THE WORLD</p>
+          <p>
+            Each map is a playground to showcase your creative thinking.
+            Purpose-built for team strategies, spectacular plays, and clutch moments.
+            Make the play others will imitate for years to come.
+          </p>
+          <a href="#" class="btn btn-danger btn-lg">VIEW ALL MAPS</a>
+        </div>
+
+        <!-- Right: Image -->
+        <div class="col-lg-6 maps-image text-center">
+          <img src="./images/maps.avif" alt="Valorant Map" class="img-fluid">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<!-- footer -->
+
+  <!-- Footer -->
+  <footer class="riot-footer">
+    
+    <!-- Top Download Text -->
+    <div class="footer-top text-center py-3">
+      <p class="mb-0 fw-bold">DOWNLOAD RIOT MOBILE COMPANION APP</p>
+    </div>
+
+    <!-- Middle Section -->
+    <div class="footer-middle text-center py-4">
+      <!-- Social Icons -->
+      <div class="social-icons mb-3">
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-discord"></i></a>
+      </div>
+
+      <!-- Riot Logo -->
+      <img src="./images/f-logo-removebg-preview.png" alt="Riot Games Logo" class="riot-logo mb-3">
+
+      <!-- Copyright -->
+      <p class="copyright">
+        © 2020-2025 Riot Games, Inc. RIOT GAMES, VALORANT and any associated logos are trademarks, 
+        service marks, and/or registered trademarks of Riot Games, Inc.
+      </p>
+      <br>
+      <br>
+      <p>Developed By jibin</p>
+    </div>
+
+    <!-- Bottom Links -->
+    <div class="footer-bottom text-center py-3">
+      <a href="#">PRIVACY NOTICE</a>
+      <a href="#">TERMS OF SERVICE</a>
+      <a href="#">COOKIE PREFERENCES</a>
+    </div>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+</body>
+
+</html>

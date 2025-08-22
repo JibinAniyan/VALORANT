@@ -1,0 +1,299 @@
+.log0 {
+  width: 5px;
+  height: 5px;
+}
+
+
+/* Dark icon buttons */
+.icon-btn {
+  background-color: #1c1c1c;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  padding: 10px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.icon-btn:hover {
+  background-color: #333;
+}
+
+/* Gradient Play Now button */
+.play-btn {
+  background: linear-gradient(90deg, #ff4655, #ff6379);
+  border: none;
+  color: black;
+  font-weight: bold;
+  padding: 10px 22px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.play-btn:hover {
+  opacity: 0.85;
+}
+
+/* 1st content */
+
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.hero {
+  height: 100vh;
+  color: white;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#valo {
+  font-family:"Protest Guerrilla", sans-serif;
+  font-size: 100px;
+  color: rgb(236, 230, 230);
+}
+
+#para {
+  font-family: "Archivo Black", sans-serif;
+  font-size: x-large;
+}
+
+
+/* cards */
+.card-img-top {
+  object-fit: cover;
+  height: 220px;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* season section */
+.v25 {
+  background: url('./images/act5.avif') no-repeat center center/cover;
+  height: 70vh;
+  position: relative;
+  width: 100%;
+}
+
+.v25 .container {
+  position: relative;
+  z-index: 2;
+}
+
+.v25::after {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  z-index: 1;
+}
+
+/* valorant section */
+.valorant-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #0c0c0c;
+}
+
+.valorant-text {
+  font-size: 1rem;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.btn-learn {
+  background-color: #ff4655;
+  color: white;
+  font-weight: bold;
+  padding: 12px 24px;
+  border-radius: 0;
+  text-transform: uppercase;
+}
+
+.valorant-video {
+  width: 100%;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+ /* we are valorant */
+ #vtitle{
+     transform: scaleY(1.5); /* Stretch vertically */
+  display: inline-block; 
+   }
+
+.agents-section {
+  background-color: #ff4655; /* red background */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 50px 0;
+}
+
+.agents-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+.agents-text h1 {
+  font-size: 4rem;
+  font-weight: 800;
+}
+
+.agents-text p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.agents-text .btn-dark {
+  padding: 15px 30px;
+  font-weight: bold;
+  font-size: 1rem;
+  border-radius: 0;
+}
+/* maps */
+/* General section */
+.maps-section {
+  background-color: #f9f6f2; /* light beige */
+  padding: 80px 0;
+  position: relative;
+}
+
+/* Left Text */
+.maps-text h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #111;
+}
+
+.maps-text .subtitle {
+  font-size: 1.2rem;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.maps-text p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.maps-text .btn-danger {
+  background-color: #ff4655;
+  border: none;
+  padding: 15px 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 0;
+}
+
+/* Right Image */
+.maps-image img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+/* Background overlay word */
+.maps-section::before {
+  content: "PLACE";
+  position: absolute;
+  top: 20%;
+  left: 10%;
+  font-size: 12rem;
+  font-weight: 900;
+  color: rgba(0, 0, 0, 0.05); /* faint overlay */
+  z-index: 0;
+  pointer-events: none;
+}
+/* Footer main wrapper */
+.riot-footer {
+  background-color: #111;
+  color: #ccc;
+  font-size: 0.9rem;
+  margin-top: 50px;
+}
+
+/* Top section */
+.footer-top {
+  background-color: #2b2b2b;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.95rem;
+}
+
+/* Middle section */
+.footer-middle {
+  background-color: #111;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin: 0 8px;
+  font-size: 1.4rem;
+  color: #fff;
+  background: #2b2b2b;
+  padding: 10px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #ff4655; /* Valorant red */
+  color: #fff;
+}
+
+.riot-logo {
+  width: 120px;
+  display: block;
+  margin: 0 auto;
+}
+
+.copyright {
+  color: #aaa;
+  font-size: 0.8rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* footer section */
+.footer-bottom {
+  background-color: #111;
+  border-top: 1px solid #222;
+}
+
+.footer-bottom a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.footer-bottom a:hover {
+  color: #ff4655;
+}
+
